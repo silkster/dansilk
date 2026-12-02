@@ -15,8 +15,8 @@ const contactLinks = [
   },
   {
     icon: FaXTwitter,
-    label: '@silksterweb',
-    href: 'https://x.com/silksterweb',
+    label: '@WhatCodeMayCome',
+    href: 'https://x.com/WhatCodeMayCome',
   },
   {
     icon: FaLinkedin,
